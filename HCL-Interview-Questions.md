@@ -1,0 +1,9 @@
+# Interview Questions
+Q1: Can you introduce yourself in terms of projects you have worked on?
+ANS: 
+                  <p>Introduction Example:</p>
+                  <p>"My name is Devender Dharmaji, and I have over 7 years of experience in data engineering, including working extensively with AWS cloud technologies. Over my career, I've worked on multiple projects that involved designing and implementing scalable data pipelines, optimizing data workflows, and enabling data-driven decision-making for organizations.</p>
+                  <p>In my most recent project, I worked on Salesforce - ECRM Application. The objective was to build a scalable ETL pipeline using AWS services such as AWS Glue, Lambda, S3, and Redshift to process and store high-volume data from various sources. I used AWS Glue for transforming the raw data into a structured format and Redshift for creating a centralized data warehouse, enabling real-time analytics for business users.</p>
+                  <p>In another project, I was part of a team building a data lake solution using Amazon S3, AWS Lake Formation, and Athena. My role involved setting up the data lake, configuring access controls, and using Athena for querying large datasets efficiently. This project significantly reduced query times and helped the organization save costs on data storage and processing.</p>
+                  <p>I've also worked on automating data workflows using Step Functions and integrating Kinesis Data Streams for real-time data ingestion. In one project, we used EMR to process big data workloads, ensuring scalability and cost-efficiency.</p>
+                  <p>Overall, my expertise lies in building robust data platforms, optimizing ETL processes, and ensuring data quality and security using AWS-native tools and frameworks. I'm passionate about leveraging cloud technologies to drive business insights and streamline operations."</p>
